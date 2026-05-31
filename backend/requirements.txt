@@ -1,0 +1,13 @@
+fastapi
+psycopg[binary]
+python-dotenv
+python-multipart
+rembg
+sqlmodel
+torch
+transformers
+Pillow
+numpy
+uvicorn[standard]
+openai>=1.40.0
+torchvision

@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CurateMyFit | AI Outfit Virtual Try-On</title>
+    <!-- Modern Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Unicons for clean minimalist icons -->
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.8/css/line.css">
+</head>
+<body>
+
+    <!-- Dynamic animated gradient background elements -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+
+    <nav class="navbar glass">
+        <div class="nav-content">
+            <div class="logo">CurateMy<span>Fit</span></div>
+            <div class="nav-links">
+                <a href="#features">Features</a>
+                <a href="#how-it-works">How it Works</a>
+                <a href="#" class="btn-primary-outline">Log in</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <div class="pill-badge glass-dark">
+                    <i class="uil uil-sparkles"></i>
+                    <span>Powered by Gemini 3.0 AI Stylist</span>
+                </div>
+                <h1 class="hero-title">Your wardrobe, <br> <span class="text-gradient">reimagined in 3D.</span></h1>
+                <p class="hero-subtitle">Upload your clothes. Let our AI mix them. Try on the best outfits instantly on a stunning interactive 3D model.</p>
+                
+                <div class="hero-cta">
+                    <button class="btn-primary">
+                        Try on web
+                        <i class="uil uil-arrow-right"></i>
+                    </button>
+                    <button class="btn-secondary">
+                        <i class="uil uil-apple"></i>
+                        Download App
+                    </button>
+                </div>
+            </div>
+
+            <!-- Floating 3D mockups of the app interface -->
+            <div class="hero-visuals">
+                <div class="mockup-card card-1 glass">
+                    <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&q=80&w=400" alt="Fashion item" class="mockup-img">
+                    <div class="mockup-info">
+                        <span class="tag">Uploaded</span>
+                        <h4>Vintage Denim</h4>
+                    </div>
+                </div>
+
+                <div class="mockup-card card-2 glass-dark">
+                    <div class="ai-scanning">
+                        <i class="uil uil-brain"></i>
+                        <p>Analyzing best matches...</p>
+                        <div class="loading-bar"><div class="fill"></div></div>
+                    </div>
+                </div>
+                
+                <div class="mockup-card card-3 glass">
+                    <div class="mannequin-placeholder">
+                        <img src="https://images.unsplash.com/photo-1618354691438-25bc04584c23?auto=format&fit=crop&q=80&w=400" alt="AI Generated fit" class="mockup-img">
+                        <div class="match-score">98% Match</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="section-title">
+                <h2>Style smarter, not harder.</h2>
+                <p>CurateMyFit replaces fashion anxiety with perfect algorithm-backed style loops.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card glass">
+                    <div class="feature-icon"><i class="uil uil-plus-circle"></i></div>
+                    <h3>Upload & Extract</h3>
+                    <p>Snap a photo of any garment. We automatically erase the background and isolate the clothing perfectly.</p>
+                </div>
+                
+                <div class="feature-card glass">
+                    <div class="feature-icon"><i class="uil uil-layers"></i></div>
+                    <h3>Compare Mixes</h3>
+                    <p>Feed the AI multiple raw items. It compares thousands of combinations to return only the best tier looks.</p>
+                </div>
+
+                <div class="feature-card glass">
+                    <div class="feature-icon"><i class="uil uil-cube"></i></div>
+                    <h3>True 2.5D Try-On</h3>
+                    <p>Stop guessing. See your newly generated outfits dynamically layered over a realistic interactive mannequin.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="review-section">
+            <div class="scrolling-reviews">
+                <div class="review-card glass-dark">
+                    <p>"Choosing what to wear was always stressful. It helps me reuse my old clothes in new outfit ideas."</p>
+                    <span class="author">— Maya H.</span>
+                </div>
+                <div class="review-card glass-dark">
+                    <p>"I added photos of my wardrobe and it builds outfits that feel very me. Very smart."</p>
+                    <span class="author">— Leo K.</span>
+                </div>
+                <div class="review-card glass-dark">
+                    <p>"The 3D virtual try-on is crazy! It scales the clothes perfectly over the body."</p>
+                    <span class="author">— Emma R.</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-left">
+                <div class="logo">CurateMy<span>Fit</span></div>
+                <p>AI style engineering for the modern wardrobe.</p>
+            </div>
+            <div class="footer-links">
+                <a href="#">Support</a>
+                <a href="#">Privacy</a>
+                <a href="#">Terms</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Simple scroll reveal for the hero mockups
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.mockup-card');
+            setTimeout(() => {
+                cards.forEach((card, index) => {
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = card.classList.contains('card-2') ? 'translateY(20px) scale(1.05)' : 'translateY(0)';
+                    }, index * 200);
+                });
+            }, 300);
+        });
+    </script>
+</body>
+</html>
